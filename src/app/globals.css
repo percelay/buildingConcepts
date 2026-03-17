@@ -9,6 +9,10 @@
   --color-blue-accent-dark: #2d5a94;
   --color-orange-accent: #D97706;
   --color-orange-accent-dark: #b45f05;
+  --color-cream: #f7f3eb;
+  --color-sand: #e7ddcf;
+  --color-steel: #556172;
+  --color-ink: #09111f;
   --color-gray-50: #F9FAFB;
   --color-gray-100: #F3F4F6;
   --color-gray-200: #E5E7EB;
@@ -32,16 +36,42 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
 }
 
 body {
   font-family: var(--font-body);
-  color: #111827;
-  background-color: #ffffff;
+  min-height: 100vh;
+  color: var(--color-ink);
+  background-color: var(--color-cream);
+  background-image:
+    radial-gradient(circle at top left, rgba(191, 10, 48, 0.08), transparent 28%),
+    radial-gradient(circle at top right, rgba(0, 40, 104, 0.12), transparent 34%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(247, 243, 235, 0.96));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
+  text-wrap: balance;
+}
+
+img {
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--color-red-accent);
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  html {
+    scroll-padding-top: 9.5rem;
+  }
 }

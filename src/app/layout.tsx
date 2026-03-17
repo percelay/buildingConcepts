@@ -17,9 +17,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Building Concepts of America, INC",
+  title: "Building Concepts of America | Steel Building Systems",
   description:
-    "Innovative Building Systems offering affordable, high quality, and efficient clear span structures.",
+    "American industrial building systems, clear-span structures, and design / build coordination for commercial, civic, and specialty facilities.",
 };
 
 export default function RootLayout({
